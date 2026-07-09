@@ -1,0 +1,21 @@
+Project Name: Cybersecurity Log Analyzer
+
+Developed By: Ritika Sharma
+
+Description:
+This project analyzes log files using Python.
+
+Features:
+- Reads log files
+- Counts INFO, WARNING and ERROR messages
+- Detects failed login attempts
+- Counts failed logins for each user
+- Detects suspicious IP addresses
+- Generates report.txt
+- Generates report.csv
+- Handles file errors using try-except
+
+Tools Used:
+- Python 3
+- Kali Linux
+- Nano Editor

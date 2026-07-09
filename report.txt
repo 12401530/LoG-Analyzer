@@ -1,0 +1,20 @@
+LOG ANALYSIS REPORT
+===================
+
+Generated on: 2026-07-09 12:23:48.708318
+
+Failed Login Users
+------------------
+Failed User: admin
+Failed User: root
+Failed User: admin
+Failed User: testuser
+Failed User: admin
+
+Log Summary
+-----------
+ERROR   : 5
+WARNING : 1
+INFO    : 2
+
+Total Failed Logins: 5
